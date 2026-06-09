@@ -1,0 +1,321 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Segoe UI,sans-serif;
+    background:linear-gradient(
+        45deg,
+        #020024,
+        #001845,
+        #7f0000,
+        #d62828,
+        #ff7b00
+    );
+    color:white;
+    overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.portal{
+
+    padding:50px;
+
+    border:5px solid orange;
+
+    border-radius:50%;
+
+    width:500px;
+    height:500px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:
+    0 0 30px orange,
+    0 0 60px red,
+    0 0 100px gold;
+
+    animation:pulse 3s infinite;
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.05);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+button{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:orange;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+button:hover{
+
+    background:red;
+
+    transform:scale(1.1);
+}
+
+/* СЕКЦИИ */
+
+section{
+    padding:100px 10%;
+    text-align:center;
+}
+
+h2{
+    margin-bottom:30px;
+    font-size:2.5rem;
+}
+
+/* ВИДЕО */
+
+.video-box iframe{
+
+    border:4px solid orange;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 0 20px orange,
+    0 0 50px red;
+}
+
+/* ГАЛЕРИЯ */
+
+.cards{
+
+    display:flex;
+
+    gap:30px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+}
+
+.card{
+
+    width:300px;
+
+    background:rgba(255,255,255,0.1);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+
+    width:100%;
+    height:250px;
+
+    object-fit:cover;
+}
+
+.card h3{
+    padding:20px;
+}
+
+/* ТАЙМЛАЙН */
+
+.line{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+}
+
+.point{
+
+    background:rgba(255,255,255,0.1);
+
+    padding:20px;
+
+    border-radius:50px;
+
+    border:2px solid orange;
+
+    box-shadow:0 0 15px orange;
+}
+
+/* ОГЪН */
+
+.fire{
+
+    font-size:120px;
+
+    animation:fireMove 1s infinite alternate;
+}
+
+@keyframes fireMove{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-20px);
+    }
+}
+
+/* FOOTER */
+
+footer{
+
+    padding:30px;
+
+    background:black;
+
+    text-align:center;
+}
+
+/* ИСКРИ */
+
+.particles{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    pointer-events:none;
+}
+
+.particles span{
+
+    position:absolute;
+
+    width:6px;
+    height:6px;
+
+    background:orange;
+
+    border-radius:50%;
+
+    animation:sparks 8s linear infinite;
+}
+
+.particles span:nth-child(1){
+    left:10%;
+    animation-delay:0s;
+}
+
+.particles span:nth-child(2){
+    left:20%;
+    animation-delay:1s;
+}
+
+.particles span:nth-child(3){
+    left:30%;
+    animation-delay:2s;
+}
+
+.particles span:nth-child(4){
+    left:40%;
+    animation-delay:3s;
+}
+
+.particles span:nth-child(5){
+    left:50%;
+    animation-delay:4s;
+}
+
+.particles span:nth-child(6){
+    left:60%;
+    animation-delay:5s;
+}
+
+.particles span:nth-child(7){
+    left:70%;
+    animation-delay:2s;
+}
+
+.particles span:nth-child(8){
+    left:80%;
+    animation-delay:6s;
+}
+
+.particles span:nth-child(9){
+    left:90%;
+    animation-delay:3s;
+}
+
+.particles span:nth-child(10){
+    left:95%;
+    animation-delay:1s;
+}
+
+@keyframes sparks{
+
+    from{
+        bottom:-10px;
+        opacity:1;
+    }
+
+    to{
+        bottom:100%;
+        opacity:0;
+    }
+}
